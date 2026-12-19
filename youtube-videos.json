@@ -1,8 +1,16 @@
 {
   "channelId": "UCQpAC3qn9g2jPInA3J-xAbQ",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQpAC3qn9g2jPInA3J-xAbQ",
-  "updatedAt": "2026-12-18T15:59:52Z",
+  "updatedAt": "2026-12-19T15:16:21Z",
   "videos": [
+    {
+      "id": "oLqHqXS2MAc",
+      "title": "CAT w/Doritos - Fish and Chips",
+      "published": "2026-12-18T20:16:38+00:00",
+      "publishedLabel": "Dec 18, 2026",
+      "thumbnail": "https://i4.ytimg.com/vi/oLqHqXS2MAc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=oLqHqXS2MAc"
+    },
     {
       "id": "kox0hvDQLHc",
       "title": "Alpine Race",
@@ -114,14 +122,6 @@
       "publishedLabel": "Jul 10, 2026",
       "thumbnail": "https://i3.ytimg.com/vi/nHbKNm3Ovk4/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=nHbKNm3Ovk4"
-    },
-    {
-      "id": "E11BSFD42bA",
-      "title": "Hot Sauced Promo",
-      "published": "2026-06-22T20:18:13+00:00",
-      "publishedLabel": "Jun 22, 2026",
-      "thumbnail": "https://i2.ytimg.com/vi/E11BSFD42bA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=E11BSFD42bA"
     }
   ]
 }
